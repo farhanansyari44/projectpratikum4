@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hnsh.id</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ── NAVBAR ─────────────────────── -->
+  <nav class="navbar">
+    <div class="navbar__logo">
+      <span class="logo-icon">&#9670;</span>
+      <span class="logo-text">Farhan Ansyari</span>
+    </div>
+
+    <ul class="navbar__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">portfolio</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="navbar__cta">
+      <a href="#contact" class="btn">Hire Me</a> 
+    </div>
+  </nav>
+  <button id="theme-toggle">🌙</button>
+
+  <!-- ── HOME ────────────────── -->
+  <section id="home" class="home">
+  <canvas id="particles"></canvas>
+
+  <div class="home-container">
+    <div class="home-left">
+      <h4>Halo, Saya</h4>
+      <h1><span>Farhan Ansyari</span></h1>
+      <p>
+        Mahasiswa Fakultas Ilmu Komputer Dan Teknologi Informasi 
+        Prodi Sistem Informasi Univesitas Muhammadiyah Sumatera Utara</p>
+        yang berfokus dalam bidang Web Development modern.
+      </p>
+      </div>
+
+      <div class="home-right">
+      <div class="home-card">
+        <img src="han.jpeg" alt="Profile">
+        <h3>2409010150</h3>
+        <p>Sistem Informasi A2 Siang</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT SECTION ──────────────── -->
+  <section class="skills" id="about">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <p class="section-subtitle">
+        Perkenalkan, nama saya Farhan Ansyari saya adalah seorang mahasiswa yang memiliki minat cukup besar dalam bidang teknologi informasi,</p> 
+        Terutama dalam pengembangan website (Web Development). saya saat ini sedang menempuh pendidikan jurusan Sistem Informasi</p> 
+        dan aktif mempelajari berbagai teknologi seperti HTML, CSS, JavaScript,</p> 
+        mempelajari perintah database(mysql), serta desain menggunakan aplikasi netbeans.
+      </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+<section id="portfolio" class="section">
+  <h2 class="title">My Portfolio</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="hansyah.jpeg" alt="Biodata Pribadi Project">
+      <h3>Biodata Pribadi Website</h3>
+      <p>Membuat website biodata pribadi menggunakan HTML dan CSS serta konsep pembuatan website yang terstruktur dan responsif.</p>
+    </div>
+  </div>
+</section>
+
+  <!-- ── SKILLS SECTION ──────────────── -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <h2 class="section-title">Keahlian Saya</h2>
+      <p class="section-subtitle">skill yang dikuasai</p>
+
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128195;</div>
+          <h3>HTML5</h3>
+          <p>Responsive layout dan modern design.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#127912;</div>
+          <h3>CSS3</h3>
+          <p>Menggunakan Flexbox & Grid untuk membuat layout lebih responsif.</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#9889;</div>
+          <h3>JavaScript</h3>
+          <p>Membuat website secara dinamis.</p>
+        </div>
+
+        <div class="skill-card">
+        <div class="skill-card__icon">&#128187;</div>
+        <h3>Database (MySQL)</h3>      
+         <p>Memahami dasar-dasar database seperti membuat tabel, Mempelajari perintah query SELECT, INSERT, UPDATE, serta inner join</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128279;</div>
+          <h3>Git & GitHub</h3>
+          <p>Mengelola versi project dan deploy ke GitHub Pages.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ──────────────── -->
+  <section id="contact" class="section">
+  <h2 class="title">Contact Me</h2>
+
+  <div class="card contact-card">
+    <form>
+      <input type="text" placeholder="Nama">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Pesan"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div class="social-contact">
+      <p>Atau hubungi saya melalui:</p>
+      <a href="https://instagram.com/Hnnsyahh" target="_blank" class="ig-btn">
+        📷 Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © 2026 hnsh_id
+</footer>
+
+<script src="script.js"></script>
+      
+</body>
+</html>
